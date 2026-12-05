@@ -7,7 +7,7 @@ name = "Google Webfonts Helper"
 description.en = "Self-host and download Google Fonts files and CSS snippets"
 description.fr = "Auto-hébergez et téléchargez les fichiers et extraits CSS des Google Fonts"
 
-version = "1.7.2~ynh2"
+version = "1.7.2~ynh3"
 
 maintainers = []
 
@@ -44,10 +44,10 @@ ram.runtime = "100M"
     default = "visitors"
 
     [install.api_key]
-    ask.en = "Google Fonts API key (optional, leave empty for demo mode)"
-    ask.fr = "Clé d'API Google Fonts (optionnelle, laissez vide pour le mode démo)"
-    help.en = "Create a free key for the 'Web Fonts Developer API' at https://console.cloud.google.com/apis/library/webfonts.googleapis.com then enable it for a project. Without a key the app starts in demo mode with only 3 example fonts."
-    help.fr = "Créez une clé gratuite pour la « Web Fonts Developer API » sur https://console.cloud.google.com/apis/library/webfonts.googleapis.com puis activez-la pour un projet. Sans clé, l'application démarre en mode démo avec seulement 3 polices d'exemple."
+    ask.en = "Google Fonts API key (optional, leave empty for keyless mode)"
+    ask.fr = "Clé d'API Google Fonts (optionnelle, laissez vide pour le mode sans clé)"
+    help.en = "Optional. Without a key the app already lists the full catalog via Google's public font metadata and downloads work; a key only switches the list to the official 'Web Fonts Developer API'. Create one for free at https://console.cloud.google.com/apis/library/webfonts.googleapis.com"
+    help.fr = "Optionnel. Sans clé, l'application liste déjà tout le catalogue via les métadonnées publiques de Google et les téléchargements fonctionnent ; une clé sert seulement à utiliser l'API officielle « Web Fonts Developer API ». Création gratuite sur https://console.cloud.google.com/apis/library/webfonts.googleapis.com"
     type = "string"
     default = ""
     optional = true

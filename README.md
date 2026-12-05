@@ -17,7 +17,7 @@ If you don't have YunoHost, please consult [the guide](https://doc.yunohost.org/
 
 A hassle-free way to self-host Google Fonts: browse the font directory, pick charsets and styles, copy the `@font-face` CSS snippets and download the font files (eot, ttf, svg, woff, woff2) as a zip archive.
 
-**Shipped version:** 1.7.2~ynh1
+**Shipped version:** 1.7.2~ynh3
 
 **Demo:** https://gwfh.mranftl.com
 
@@ -29,7 +29,7 @@ A hassle-free way to self-host Google Fonts: browse the font directory, pick cha
 ## Disclaimers / important information
 
 * The app itself has no login: it is wrapped by the YunoHost portal only if you restrict its main permission to logged-in users.
-* The font **list** is fetched from Google's Web Fonts Developer API, which requires a free API key. Without a key the app starts in **demo mode** and shows only 3 example fonts. Create a key at <https://console.cloud.google.com/apis/library/webfonts.googleapis.com> and paste it in the app's config panel, then it will restart with the full font list.
+* Without an API key the app lists the full font catalog by fetching Google's public font metadata at startup (refreshed weekly); font downloads never required a key. A free 'Web Fonts Developer API' key can optionally be set in the app's config panel to source the list from the official API instead: <https://console.cloud.google.com/apis/library/webfonts.googleapis.com>
 * Upstream hardcodes absolute URLs, so the app should be installed at the **root of a domain** (`/`). The package patches and serves the UI for a sub-path on a best-effort basis, but the root install is the supported one.
 * Downloaded font files themselves come from Google's public font servers at request time: the app does not store a copy of the whole Google Fonts library.
 

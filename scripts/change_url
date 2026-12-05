@@ -22,9 +22,7 @@ ynh_config_change_url_nginx
 # SPECIFIC MODIFICATIONS
 #=================================================
 
-# Nothing to do in dist/public/index.html: the built frontend's <base href="/">
-# is root-relative and domain-independent, and the app only supports path=/
-# (see manifest). Rewriting it to "$path/" used to yield href="//" at path=/.
+# <base href="/"> is root-relative and domain-independent; app is root-only
 
 #=================================================
 # END OF SCRIPT

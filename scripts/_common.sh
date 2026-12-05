@@ -18,10 +18,13 @@ build_gwfh() {
 	mkdir -p "$install_dir/dist/test"
 	cp "$install_dir/test/googlefonts.json" "$install_dir/dist/test/"
 
-	# Upstream's grunt build ships <base href="/"> and the app only works at
-	# the root of a domain (see manifest path comment), so leave it untouched.
-	# Rewriting it to "$path/" produced href="//" when path=/, which made the
-	# browser fetch app assets from the host "//" and the page stayed blank.
+	# Upstream ships <base href="/"> and the app is root-only; rewriting to
+	# "$path/" used to yield href="//" at path=/ (blank page). Leave untouched.
+
+	# Keyless full catalog comes from patches/main/public-metadata-catalog.patch
+
+	# The catalog is fetched once at service start; nudge it weekly
+	ynh_config_add --template="cron.d" --destination="/etc/cron.d/$app"
 
 	chown -R "$app:www-data" "$install_dir"
 }
