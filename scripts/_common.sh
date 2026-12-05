@@ -18,8 +18,10 @@ build_gwfh() {
 	mkdir -p "$install_dir/dist/test"
 	cp "$install_dir/test/googlefonts.json" "$install_dir/dist/test/"
 
-	# Upstream hardcodes '/', point the app at its install path instead
-	ynh_replace --match='<base href="/">' --replace="<base href=\"$path/\">" --file="$install_dir/dist/public/index.html"
+	# Upstream's grunt build ships <base href="/"> and the app only works at
+	# the root of a domain (see manifest path comment), so leave it untouched.
+	# Rewriting it to "$path/" produced href="//" when path=/, which made the
+	# browser fetch app assets from the host "//" and the page stayed blank.
 
 	chown -R "$app:www-data" "$install_dir"
 }

@@ -22,8 +22,9 @@ ynh_config_change_url_nginx
 # SPECIFIC MODIFICATIONS
 #=================================================
 
-# The built frontend resolves its URLs relative to this base tag
-sed -i -E "s|<base href=\"[^\"]*\">|<base href=\"$path/\">|" "$install_dir/dist/public/index.html"
+# Nothing to do in dist/public/index.html: the built frontend's <base href="/">
+# is root-relative and domain-independent, and the app only supports path=/
+# (see manifest). Rewriting it to "$path/" used to yield href="//" at path=/.
 
 #=================================================
 # END OF SCRIPT
