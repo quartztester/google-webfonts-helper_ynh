@@ -8,8 +8,6 @@ It shall NOT be edited by hand.
 [![Integration level](https://dash.yunohost.org/integration/google-webfonts-helper.svg)](https://dash.yunohost.org/appci/app/google-webfonts-helper) ![Working status](https://ci-apps.yunohost.org/ci/badges/google-webfonts-helper.status.svg) ![Maintenance status](https://ci-apps.yunohost.org/ci/badges/google-webfonts-helper.maintain.svg)<br>
 [![Install Google Webfonts Helper with YunoHost](https://install-app.yunohost.org/install-with-yunohost.svg)](https://install-app.yunohost.org/?app=google-webfonts-helper)
 
-*[Lire ce readme en français.](./README_fr.md)*
-
 > *This package allows you to install Google Webfonts Helper quickly and simply on a YunoHost server.
 If you don't have YunoHost, please consult [the guide](https://doc.yunohost.org/admin/get_started/install_on/) to learn how to install it.*
 

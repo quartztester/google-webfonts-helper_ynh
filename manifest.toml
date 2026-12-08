@@ -58,7 +58,8 @@ ram.runtime = "100M"
     [resources.sources.main]
     url = "https://github.com/majodev/google-webfonts-helper/archive/refs/tags/v1.7.2.tar.gz"
     sha256 = "0561f476fe81fb86bfd1c664d72580865cb2c58c4f0f04a83285cf13951a5787"
-    autoupdate.strategy = "latest_github_release"
+    autoupdate.strategy = "latest_github_tag"
+    autoupdate.version_regex = '^v@?(.*)$'
 
     [resources.system_user]
 
