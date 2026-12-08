@@ -37,18 +37,8 @@ A hassle-free way to self-host Google Fonts: browse the font directory, pick cha
 * Official admin documentation: <https://github.com/majodev/google-webfonts-helper#readme>
 * Upstream app code repository: <https://github.com/majodev/google-webfonts-helper>
 * YunoHost documentation for this app: <https://yunohost.org/app_google-webfonts-helper>
-* Report a bug: <https://github.com/YunoHost-Apps/google-webfonts-helper_ynh/issues>
+* Report a bug: <https://github.com/quartztester/google-webfonts-helper_ynh/issues>
 
 ## Developer info
-
-Please send your pull request to the [testing branch](https://github.com/YunoHost-Apps/google-webfonts-helper_ynh/tree/testing).
-
-To try the testing branch, please proceed like that.
-
-``` bash
-sudo yunohost app install https://github.com/YunoHost-Apps/google-webfonts-helper_ynh/tree/testing --debug
-or
-sudo yunohost app upgrade google-webfonts-helper -u https://github.com/YunoHost-Apps/google-webfonts-helper_ynh/tree/testing --debug
-```
 
 **More info regarding app packaging:** <https://doc.yunohost.org/dev/packaging/>
